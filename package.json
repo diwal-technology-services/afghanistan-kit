@@ -1,0 +1,13 @@
+{
+  "name": "afghanistan-kit",
+  "version": "1.0.0",
+  "description": "Afghanistan provinces (Farsi, Pashto, English), Afghan calendar dates, mobile number validation and Farsi digits",
+  "type": "module",
+  "exports": "./src/index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["afghanistan", "farsi", "pashto", "solar-hijri", "provinces", "phone-validation"],
+  "homepage": "https://diwal.af/en",
+  "author": "Diwal Technology Services (https://diwal.af)",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
